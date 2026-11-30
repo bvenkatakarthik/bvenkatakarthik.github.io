@@ -6,7 +6,7 @@ categories: journal
 tags: [documentation,sample]
 ---
 
-**Ref**: 
+# References: 
 
 * CodeSignal's "Implementing AI algorithms from scratch" course. Link to the course: [Link](https://codesignal.com/learn/paths/implementing-ai-algorithms-from-scratch).  
 
@@ -21,6 +21,8 @@ Linear Regression using Gradient Descent.
 **ROUGH NOTES (!)**    
 Updated: 10/11/2026 
 
+# Gradient Descent
+
 Gradient descent is an iterative optimization algorithm for minimizing a function, usually a loss function which quantifies the disparity between predicted and actual results.
 
 Gradient descent operates in several iterative steps: 
@@ -34,7 +36,7 @@ Gradient descent operates in several iterative steps:
 
 A vital component of gradient descent is the learning rate, which determines the size of the descent towards the optimum solution. It is important to note that if the learning rate is too high, we may overshoot the minimum, and if it's too low, the convergence to the minimum may take too long.
 
-[**Gradient Descent for Linear Regression**] 
+# Gradient Descent for Linear Regression  
 
 Consider the multiple linear regression setup in previous post. Link to the post: [Link](https://bvenkatakarthik.github.io/MLS_2_Multiple_Linear_Regression_2026_11_05).
 
@@ -64,7 +66,7 @@ $${ \theta \longleftarrow \theta - \alpha \frac{1}{n} \mathbf{X} ^{T} (\mathbf{X
 
 Here, ${ \alpha }$ is the learning rate, which determines the size of our steps in the descent.
 
-[**Cost function in Python**] 
+# Cost function in Python 
 
 Here is the Cost Function in Python: 
 
@@ -78,7 +80,7 @@ def cost(X, y, theta):
     return cost
 ```
 
-[**Gradient Descent in Python**] 
+# Gradient Descent in Python 
 
 Here is the above Gradient Descent in Python: 
 
@@ -110,7 +112,7 @@ theta, cost_history, theta_history = gradient_descent(X_b,y,theta,lr,n_iter) # G
 
 Note that `np.random.randn(100, 1)` generates a ${ 100 \times 1 }$ numpy array filled with ${ 100 }$ numbers sampled from a standard normal distribution. Here we have used it to create feature-value pairs. 
 
-[**Example**] 
+# Example 
 
 Consider the problem of estimating real estate prices based on the size of houses. 
 
@@ -150,7 +152,7 @@ The output is:
 Trained parameters: [ 66.47420131 153.41274427], R-squared: 0.13201581241330607
 ```
 
-[**Example**] 
+# Example 
 
 Consider the problem of estimating real estate prices based on the size of houses. 
 
@@ -248,7 +250,7 @@ Iteration 480: Cost = 13.9861998317372
 Iteration 490: Cost = 11.439409872999093
 ```
 
-[**Example**] 
+# Example 
 
 Now we will change our approach slightly in the real estate prediction model. 
 
