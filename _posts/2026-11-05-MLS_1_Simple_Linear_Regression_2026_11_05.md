@@ -23,6 +23,7 @@ Simple Linear Regression.
 **ROUGH NOTES (!)**    
 Updated: 21/11/2026 
 
+# Simple Linear Regression
 
 Eg: Suppose you own a restaurant and want to predict your sales for the next week. You pull out your past data, relating your advertisement hours with sales details. 
 
@@ -66,7 +67,7 @@ $${ {\begin{aligned} &\, \hat{m} = \frac{\sum _{i = 1} ^{n} (x _i - \bar{x}) (y 
 
 Here ${ \bar{x} }$ is the mean of ${ x _i }$s and ${ \bar{y} }$ is the mean of ${ y _i }$s. 
 
-[**Calculating Regression Coefficients**] 
+# Calculating Regression Coefficients 
 
 ```
 import numpy as np
@@ -87,7 +88,7 @@ c = mean_y - m * mean_x
 print(f"Model: y = {c} + {m}*x")  # Output: Model: y= 2.2 + 0.6*x
 ```
 
-[**Visualizing Linear Regression**] 
+# Visualizing Linear Regression  
 
 We can see how the linear model represents the relationship within the data.
 
