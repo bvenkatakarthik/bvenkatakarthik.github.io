@@ -107,7 +107,7 @@ Here is the result:
 
 ![](https://d.l3n.co/2rcrN6LS.png)
 
-[**Example**] 
+# Example 
 
 Consider the example of predicting sales based on ad costs. 
 
