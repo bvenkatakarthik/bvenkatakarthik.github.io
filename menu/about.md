@@ -24,7 +24,7 @@ permalink: /about
 
 **Speculation:**
 
-**Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
+**Why nations fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
 
 **Speculation:** 
 
