@@ -6,7 +6,7 @@ categories: journal
 tags: [documentation,sample]
 ---
 
-**Ref**: 
+# References: 
 
 * CodeSignal's "Implementing AI algorithms from scratch" course. Link to the course: [Link](https://codesignal.com/learn/paths/implementing-ai-algorithms-from-scratch).  
 
@@ -20,6 +20,8 @@ Multiple Linear Regression.
 
 **ROUGH NOTES (!)**    
 Updated: 5/11/2026 
+
+# Multiple Linear Regression
 
 Eg: Suppose we want to predict house prices. Note that they depend on multiple factors, like location, size, and number of rooms. 
 
@@ -73,7 +75,7 @@ $${ \hat{\beta} = (\mathbf{X} ^T \mathbf{X}) ^{-1} \mathbf{X} ^T \mathbf{y} . }$
 
 This is called the normal equation. 
 
-[**Python Implementation**] 
+# Python Implementation  
 
 First, we set up our dataset: 
 
@@ -104,7 +106,7 @@ beta = np.linalg.inv(X.T @ X) @ X.T @ y
 # would work. 
 ```
 
-[**Model's Performance Evaluation**] 
+# Model's Performance Evaluation 
 
 After completing our model, we need to evaluate its performance. We will use the coefficient of determination (${ R ^2  }$ score) for that. It indicates how well our model fits the data. 
 
