@@ -20,7 +20,7 @@ permalink: /about
 
 **Speculation:** 
 
-**Basic Lifestyle advice: [Link](https://bvenkatakarthik.github.io/Post_2026_09_24).**
+**Basic lifestyle advice: [Link](https://bvenkatakarthik.github.io/Post_2026_09_24).**
 
 **Speculation:**
 
