@@ -6,7 +6,7 @@ categories: journal
 tags: [documentation,sample]
 ---
 
-**Ref**: 
+# References: 
 
 * CodeSignal's "Implementing AI algorithms from scratch" course. Link to the course: [Link](https://codesignal.com/learn/paths/implementing-ai-algorithms-from-scratch).  
 
@@ -20,6 +20,8 @@ Logistic Regression.
 
 **ROUGH NOTES (!)**    
 Updated: 11/11/2026 
+
+# Classification
 
 We'll now consider the problem of Classification. 
 
@@ -97,7 +99,7 @@ $${ \theta \longleftarrow \theta + \frac{\alpha}{n} \mathbf{X} ^{T} \left( \math
 
 Here, ${ \alpha }$ is the learning rate, which determines the size of our steps in the descent. 
 
-[**Python Implementation**] 
+# Python Implementation 
 
 We will first implement the sigmoid function 
 
@@ -153,7 +155,7 @@ def predict(X, theta, threshold=0.5):
     return predict_prob(X, theta) >= threshold
 ```
 
-[**Example**] 
+# Example 
 
 Here we use data generated using multivariate normals. 
 
