@@ -28,7 +28,7 @@ permalink: /about
 
 **Speculation:** 
 
-**It seems AI has superhuman intelligence, atleast in mathematics.** 
+**It seems AI has superhuman intelligence, atleast in mathematics. Things which were called "stochastic parrots" now produce more complex, intelligent behaviour.** 
 
 **eIt seems we don't fully understand how AI works. It seems AI can be risky to humanity.**
 
