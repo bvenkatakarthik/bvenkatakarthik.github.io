@@ -28,9 +28,13 @@ permalink: /about
 
 **Speculation:** 
 
-**Risks of AI: [Link](https://bvenkatakarthik.github.io/Risks_of_AI_2026_09_25).**
+**It seems AI has superhuman intelligence, atleast in mathematics.** 
+
+**eIt seems we don't fully understand how AI works. It seems AI can be risky to humanity.**
 
 **Risks aside, 2026 turned out to be a very important year in the history of math: [Link](https://x.com/OpenAI/status/2107596713791767021?s=20), [Link](https://youtu.be/liPcU6Wz6K8?si=OdsHV7iG3uDFD2I9).**
+
+**To consider: Career advice in AI: [Link](https://youtu.be/AuZoDsNmG_s?si=mnud2T_xEFSL2LY-).**
 
 **Speculation:**  
 
