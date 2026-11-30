@@ -34,8 +34,6 @@ permalink: /about
 
 **Risks aside, 2026 turned out to be a very important year in the history of math: [Link](https://x.com/OpenAI/status/2107596713791767021?s=20), [Link](https://youtu.be/liPcU6Wz6K8?si=OdsHV7iG3uDFD2I9).**
 
-**To consider: Career advice in AI: [Link](https://youtu.be/AuZoDsNmG_s?si=mnud2T_xEFSL2LY-).**
-
 **Speculation:**  
 
 **Consider the causal network behind anything.**
