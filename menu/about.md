@@ -20,11 +20,11 @@ permalink: /about
 
 **Speculation:** 
 
-**Basic lifestyle advice: [Link](https://bvenkatakarthik.github.io/Post_2026_09_24).**
+**Basic Lifestyle advice: [Link](https://bvenkatakarthik.github.io/Post_2026_09_24).**
 
 **Speculation:**
 
-**Why nations fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
+**Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
 
 **Speculation:** 
 
