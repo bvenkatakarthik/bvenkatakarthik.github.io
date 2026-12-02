@@ -96,8 +96,6 @@ Feel free to email me! My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https://www.youtube.com/@maethenthusiast/videos). 
 
-Some Math related resources: [Khan Academy](https://www.khanacademy.org/), [Art of Problem Solving](https://artofproblemsolving.com/videos), [Oxford Math Lecture Notes](https://courses.maths.ox.ac.uk/course/index.php?categoryid=25), [MIT OCW](https://www.youtube.com/@mitocw), [NPTEL](https://www.youtube.com/@iit/playlists). 
-
 | ![](https://a.l3n.co/cUGJWm.png) | 
 |:--:|
 | ![](https://c.l3n.co/cVwuGA.jpg) |  
