@@ -114,7 +114,7 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 |:--:| 
 | ${ \Large \textbf{The World: Life} }$  | 
 
-One tends to forget there are aspects of The World one doesn't understand. 
+### One tends to forget there are aspects of The World one doesn't understand. 
 
 
 
