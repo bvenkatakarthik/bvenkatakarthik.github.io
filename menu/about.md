@@ -18,9 +18,7 @@ permalink: /about
 
 **${ \boxed{\star} }$ Humanity has achieved science and engineering feats. I hope we also move towards a society where no human struggles to meet their basic needs.**
 
-**Speculation:**
-
-**Consider principles one can abide by in both good times and bad times.** 
+**${ \boxed{\star} }$ Consider principles one can abide by in both good times and bad times.** 
 
 **Speculation:** 
 
