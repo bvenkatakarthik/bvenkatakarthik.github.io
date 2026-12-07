@@ -22,10 +22,6 @@ permalink: /about
 
 **Consider principles one can abide by in both good times and bad times.** 
 
-**Speculation:** 
-
-**Basic lifestyle advice: [Link](https://bvenkatakarthik.github.io/Post_2026_09_24).**
-
 **Speculation:**
 
 **Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
