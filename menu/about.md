@@ -116,7 +116,9 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 |:--:| 
 | ${ \Large \textbf{The World: Life} }$  | 
 
-**${ \boxed{\star} }$ Of all things lost or gained, I guess truth being lost is quite severe.** 
+**${ \boxed{\star} }$ Of all things lost or gained, I guess truth being lost is quite severe.**
+
+We tend to forget everything in life is "borrowed" in some sense.  
 
 
 
