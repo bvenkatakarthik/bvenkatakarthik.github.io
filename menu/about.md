@@ -118,7 +118,6 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 
 **${ \boxed{\star} }$ Of all things lost or gained, I guess truth being lost is quite severe.**
 
-We tend to forget everything in life is "borrowed" in some fundamental sense.  
 
 
 
