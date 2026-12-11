@@ -52,9 +52,9 @@ permalink: /about
 
 **I am curious about why exactly are sapiens more capable than other primates. Link to a video: [Link](https://youtu.be/AChiX9nLRQQ?si=0ZxGy10wW1t2e-PH).**
 
-**Q) Why do we have The World, with these features:** 
+**Q) Why do we have THE WORLD, with these features:** 
 
-**The Birth of The World, a video: [Link](https://youtu.be/HdPzOWlLrbE?si=DPaW0GvG2Cs5krO7).**
+**The Birth of THE WORLD, a video: [Link](https://youtu.be/HdPzOWlLrbE?si=DPaW0GvG2Cs5krO7).**
 
 **The Birth of Humans, videos: [Link](https://youtu.be/StqZI9pMq0U?si=Rek7ccVJ35YbN9R4), [Link](https://youtu.be/yqc9zX04DXs?si=8Stn4DL67ID3kYLv).** 
 
@@ -64,17 +64,17 @@ permalink: /about
 
 **Now the observable world is unimaginably vast.**
 
-**We don't know what Dark Energy and Dark Matter are. They seem to constitute about ${ \mathbf{95} \% }$ of the mass-energy of the world.** 
+**We don't know what Dark Energy and Dark Matter are. They seem to constitute about ${ \mathbf{95} \% }$ of the mass-energy of THE WORLD.** 
 
 **“The nitrogen in our DNA, the calcium in our teeth, the iron in our blood, the carbon in our apple pies were made in the interiors of collapsing stars. We are made of starstuff.” - Carl Sagan.**
 
 **Life evolved over ${ \mathbf{1,000,000,000} }$s of years of a survival game.** 
 
-**Q) Why do we have The World, with these features?** 
+**Q) Why do we have THE WORLD, with these features?** 
 
 Hi I am Karthik, a Math and AI enthusiast.  
 
-I am curious about the Nature and Purpose of The World.
+I am curious about the Nature and Purpose of THE WORLD.
 
 I am curious about cultivating Happiness in Life.
 
@@ -97,20 +97,20 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 | ![](https://a.l3n.co/cUGJWm.png) | 
 |:--:|
 | ![](https://c.l3n.co/cVwuGA.jpg) |  
-| ${ \Large \textbf{The World: Birth} }$  |
+| ${ \Large \textbf{THE WORLD: Birth} }$  |
 
 | ![](https://b.l3n.co/oKOJnH.jpg) | 
 |:--:| 
-| ${ \Large \textbf{The World: Scale} }$  |
+| ${ \Large \textbf{THE WORLD: Scale} }$  |
 
 
 | ![](https://c.l3n.co/cFmQvP.gif) | 
 |:--:| 
-| ${ \Large \textbf{The World: Elements} }$  |
+| ${ \Large \textbf{THE WORLD: Elements} }$  |
 
 | ![](https://d.l3n.co/c9Npoz.png) | 
 |:--:| 
-| ${ \Large \textbf{The World: Life} }$  | 
+| ${ \Large \textbf{THE WORLD: Life} }$  | 
 
 Of all things lost or gained, I guess truth being lost is quite severe.
 
