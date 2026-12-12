@@ -22,7 +22,7 @@ permalink: /about
 
 **Speculation::** 
 
-**Basic productivity advice: Measure in results; Prioritise.** 
+**Basic productivity advice: Measure productivity in results; Prioritise your time.** 
 
 **Speculation:**
 
