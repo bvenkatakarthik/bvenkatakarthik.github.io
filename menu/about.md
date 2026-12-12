@@ -20,6 +20,10 @@ permalink: /about
 
 **Consider principles one can abide by in both good times and bad times.** 
 
+**Speculation:** 
+
+**I suspect some version of "karmic burden" holds true.**
+
 **Speculation:**
 
 **Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
@@ -113,6 +117,8 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 | ${ \Large \textbf{THE WORLD: Life} }$  | 
 
 Of all things lost or gained, I guess truth being lost is quite severe.
+
+
 
 
 
