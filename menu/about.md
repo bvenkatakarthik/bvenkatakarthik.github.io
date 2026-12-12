@@ -114,6 +114,8 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 
 Of all things lost or gained, I guess truth being lost is quite severe.
 
+I suspect some form of "karmic burden" holds true. 
+
 
 
 
