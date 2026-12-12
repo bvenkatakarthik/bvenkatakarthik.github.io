@@ -18,6 +18,8 @@ permalink: /about
 
 **${ \boxed{\star} }$ I hope we move towards a society where no human struggles to meet their basic needs.**
 
+**${ \boxed{\star} }$ I suspect some form of "karmic burden" holds true.**
+
 **Consider principles one can abide by in both good times and bad times.** 
 
 **Speculation:**
