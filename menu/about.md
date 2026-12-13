@@ -42,6 +42,8 @@ permalink: /about
 
 **I am curious about why exactly are sapiens more capable than other primates. Link to a video: [Link](https://youtu.be/AChiX9nLRQQ?si=0ZxGy10wW1t2e-PH).**
 
+**Speculation:** 
+
 **Q) Why do we have THE WORLD, with these features:** 
 
 **The Birth of THE WORLD, a video: [Link](https://youtu.be/HdPzOWlLrbE?si=DPaW0GvG2Cs5krO7).**
