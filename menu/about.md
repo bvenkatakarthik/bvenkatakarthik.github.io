@@ -14,10 +14,6 @@ permalink: /about
 
 **Compassion also seems to be beneficial.**
 
-**${ \boxed{\star} }$ Perhaps: One should try to create more value than the value one consumes.**
-
-**${ \boxed{\star} }$ I hope we move towards a society where no human struggles to meet their basic needs.**
-
 **Consider principles one can abide by in both good times and bad times.**
 
 **Speculation:**
