@@ -52,9 +52,9 @@ permalink: /about
 
 **I am curious about why exactly are sapiens more capable than other primates. Link to a video: [Link](https://youtu.be/AChiX9nLRQQ?si=0ZxGy10wW1t2e-PH).**
 
-**Q) Why do we have ${ {\color{blue}{\textbf{THE WORLD}}} }$, with these features:** 
+**Q) Why do we have THE WORLD, with these features:** 
 
-**The Birth of ${ {\color{blue}{\textbf{THE WORLD}}} }$, a video: [Link](https://youtu.be/HdPzOWlLrbE?si=DPaW0GvG2Cs5krO7).**
+**The Birth of THE WORLD, a video: [Link](https://youtu.be/HdPzOWlLrbE?si=DPaW0GvG2Cs5krO7).**
 
 **The Birth of Humans, videos: [Link](https://youtu.be/StqZI9pMq0U?si=Rek7ccVJ35YbN9R4), [Link](https://youtu.be/yqc9zX04DXs?si=8Stn4DL67ID3kYLv).** 
 
@@ -70,11 +70,11 @@ permalink: /about
 
 **Life evolved over ${ \mathbf{1,000,000,000} }$s of years of a survival game.** 
 
-**Q) Why do we have ${ {\color{blue}{\textbf{THE WORLD}}} }$, with these features?** 
+**Q) Why do we have THE WORLD, with these features?** 
 
 Hi I am Karthik, a Math and AI enthusiast.  
 
-I am curious about the Nature and Purpose of ${ {\color{blue}{\textbf{THE WORLD}}} }$.
+I am curious about the Nature and Purpose of THE WORLD.
 
 I am curious about cultivating Happiness in Life.
 
@@ -97,32 +97,19 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 | ![](https://a.l3n.co/cUGJWm.png) | 
 |:--:|
 | ![](https://c.l3n.co/cVwuGA.jpg) |  
-| ${ \Large \textbf{${ {\color{blue}{\textbf{THE WORLD}}} }$: Birth} }$  |
+| ${ \Large \textbf{THE WORLD: Birth} }$  |
 
 | ![](https://b.l3n.co/oKOJnH.jpg) | 
 |:--:| 
-| ${ \Large \textbf{${ {\color{blue}{\textbf{THE WORLD}}} }$: Scale} }$  |
+| ${ \Large \textbf{THE WORLD: Scale} }$  |
 
 
 | ![](https://c.l3n.co/cFmQvP.gif) | 
 |:--:| 
-| ${ \Large \textbf{${ {\color{blue}{\textbf{THE WORLD}}} }$: Elements} }$  |
+| ${ \Large \textbf{THE WORLD: Elements} }$  |
 
 | ![](https://d.l3n.co/c9Npoz.png) | 
 |:--:| 
-| ${ \Large \textbf{${ {\color{blue}{\textbf{THE WORLD}}} }$: Life} }$  | 
+| ${ \Large \textbf{THE WORLD: Life} }$  | 
 
-**Of all things lost or gained, I guess truth being lost is quite severe.**
-
-
-
-
-
-
-
-
-
-
-
-
-
+Of all things lost or gained, I guess truth being lost is quite severe.
