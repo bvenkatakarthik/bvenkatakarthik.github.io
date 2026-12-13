@@ -14,21 +14,9 @@ permalink: /about
 
 **Compassion also seems to be beneficial.**
 
-**${ \boxed{\star} }$ I hope we move towards a society where no human struggles to meet their basic needs.**
-
-**Consider principles one can abide by in both good times and bad times.**
-
 **Speculation:**
 
 **Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
-
-**Speculation:** 
-
-**It seems AI has superhuman intelligence, atleast in mathematics. Algorithms which were called "stochastic parrots" now produce more complex, intelligent behaviour.** 
-
-**It seems we don't fully understand how AI works. It seems AI can be risky to humanity.**
-
-**Risks aside, 2026 turned out to be a very important year in the history of math: [Link](https://x.com/OpenAI/status/2107596713791767021?s=20), [Link](https://youtu.be/liPcU6Wz6K8?si=OdsHV7iG3uDFD2I9).**
 
 **Speculation:**  
 
@@ -39,8 +27,6 @@ permalink: /about
 **We develop compassion for all living beings?** 
 
 **Speculation:**
-
-**Politizane on wealth inequality in America: [Link](https://youtu.be/2GxlL5-0m_g?si=-oUkAFCnMpYjOrKo).** 
 
 **Wilkinson, Sapolsky on harms of socioeconomic inequality: [Link](https://youtu.be/cZ7LzE3u7Bw?si=h7J_01w4dzMKhvos), [Link](https://youtu.be/A4UMyTnlaMY?si=sMb4jsZPYnkMxbk1).**
 
