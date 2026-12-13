@@ -8,15 +8,13 @@ permalink: /about
 
 **Speculation: [Mindfulness](https://bvenkatakarthik.github.io/Mindfulness_Langer_2026_08_4)**
 
-**${ (noticing things)**
+**(noticing things)**
 
 **is beneficial.**
 
 **Compassion also seems to be beneficial.**
 
-**Perhaps: One should try to create more value than the value one consumes.**
-
-**I hope we move towards a society where no human struggles to meet their basic needs.**
+**${ \boxed{\star} }$ I hope we move towards a society where no human struggles to meet their basic needs.**
 
 **Consider principles one can abide by in both good times and bad times.**
 
@@ -112,4 +110,4 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 |:--:| 
 | ${ \Large \textbf{THE WORLD: Life} }$  | 
 
-Of all things lost or gained, I guess truth being lost is quite severe.
+**Of all things lost or gained, I guess truth being lost is quite severe.**
