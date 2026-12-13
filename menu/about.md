@@ -20,10 +20,6 @@ permalink: /about
 
 **Consider principles one can abide by in both good times and bad times.**
 
-**Speculation:** 
-
-**${ \boxed{\star} }$ Consider having preferences instead of desires.**
-
 **Speculation:**
 
 **Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
