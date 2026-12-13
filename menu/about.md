@@ -112,7 +112,7 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 |:--:| 
 | ${ \Large \textbf{THE WORLD: Life} }$  | 
 
-Of all things lost or gained, I guess truth being lost is quite severe.
+**Of all things lost or gained, I guess truth being lost is quite severe.**
 
 
 
