@@ -8,15 +8,29 @@ permalink: /about
 
 **Speculation: [Mindfulness](https://bvenkatakarthik.github.io/Mindfulness_Langer_2026_08_4)**
 
-**(noticing things)**
+**${ \boxed{\star} }$ (noticing things)**
 
 **is beneficial.**
 
 **Compassion also seems to be beneficial.**
 
+**${ \boxed{\star} }$ Perhaps: One should try to create more value than the value one consumes.**
+
+**${ \boxed{\star} }$ I hope we move towards a society where no human struggles to meet their basic needs.**
+
+**Consider principles one can abide by in both good times and bad times.**
+
 **Speculation:**
 
 **Why Nations Fail: [Link](https://youtu.be/eRJF-dtoIn0?si=jao6tPIkXzCX-SDk).**
+
+**Speculation:** 
+
+**It seems AI has superhuman intelligence, atleast in mathematics. Algorithms which were called "stochastic parrots" now produce more complex, intelligent behaviour.** 
+
+**It seems we don't fully understand how AI works. It seems AI can be risky to humanity.**
+
+**Risks aside, 2026 turned out to be a very important year in the history of math: [Link](https://x.com/OpenAI/status/2107596713791767021?s=20), [Link](https://youtu.be/liPcU6Wz6K8?si=OdsHV7iG3uDFD2I9).**
 
 **Speculation:**  
 
@@ -96,4 +110,4 @@ Link to my Inquiry Based Mathematics Youtube Channel: [Maeth Enthusiast](https:/
 |:--:| 
 | ${ \Large \textbf{THE WORLD: Life} }$  | 
 
-**Of all things lost or gained, I guess truth being lost is quite severe.**
+Of all things lost or gained, I guess truth being lost is quite severe.
