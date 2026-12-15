@@ -13,5 +13,5 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 Note to self: 
 
 <div align="center">
-    <img src="https://a.l3n.co/AmSDb31y.jpeg" width="400" height="400"/> 
+    <img src="https://a.l3n.co/AmSDb31y.jpeg" width="500" height="600"/> 
 </div>
