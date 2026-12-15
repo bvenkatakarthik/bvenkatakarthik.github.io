@@ -12,4 +12,6 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 Note to self: 
 
-![](https://a.l3n.co/AmSDb31y.jpeg).
+<div align="center">
+    <img src="https://a.l3n.co/AmSDb31y.jpeg" width="400" height="400"/> 
+</div>
