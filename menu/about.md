@@ -15,6 +15,12 @@ If you’re interested in Math, consider Oxford Math Notes: [Link](https://cours
 
 # NOTE TO SELF:
 
+Greek Maxims: 
+
+* KNOW YOURSELF.
+
+* NOTHING IN EXCESS. 
+
 <div align="center">
     <img src="https://a.l3n.co/AmSDb31y.jpeg" width="500" height="600"/> 
 </div>
