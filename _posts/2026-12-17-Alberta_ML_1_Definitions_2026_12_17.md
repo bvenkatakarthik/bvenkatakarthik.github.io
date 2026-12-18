@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Alberta ML-1"
+title: "Alberta ML-1 Definitions"
 author: "Karthik"
 categories: journal
 tags: [documentation,sample]
