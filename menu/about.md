@@ -25,5 +25,3 @@ Greek Maxims:
     <img src="https://a.l3n.co/AmSDb31y.jpeg" width="500" height="600"/> 
 </div>
 
-"In the absence of any other proof, the thumb alone would convince me of God's existence." - Newton.
-
