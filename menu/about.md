@@ -22,9 +22,3 @@ Greek Maxims:
 * NOTHING IN EXCESS.
 
 
-# NOTE TO SELF: 
-
-<div align="center">
-    <img src="https://a.l3n.co/AmSDb31y.jpeg" width="500" height="600"/> 
-</div>
-
