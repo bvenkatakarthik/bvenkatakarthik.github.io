@@ -21,4 +21,10 @@ Greek Maxims:
 
 * NOTHING IN EXCESS.
 
+# NOTE TO SELF: 
+
+Ask enough WHYs and one realises how little one knows.
+
+
+
 
