@@ -25,11 +25,7 @@ Greek Maxims:
 
 Ask enough WHYs and one realises how little one knows.
 
-# NOTE TO SELF: 
 
-What is the SELF? 
-
-Arguably, there is an aspect of oneself that stays with one in all life experiences. That is perhaps one’s true self. 
 
 
 
