@@ -19,11 +19,7 @@ Greek Maxims:
 
 * KNOW YOURSELF.
 
-* NOTHING IN EXCESS.
-
-# NOTE TO SELF: 
-
-Ask enough WHYs and one realises how little one knows.
+* NOTHING IN EXCESS. 
 
 # NOTE TO SELF: 
 
