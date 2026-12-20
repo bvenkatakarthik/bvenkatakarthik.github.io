@@ -27,11 +27,11 @@ Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble
 
 Consider: 
 
- * **LIMITED SENSE PLEASURES.**
+ * LIMITED SENSE PLEASURES.
    
- * **MINDFULNESS.**
+ * MINDFULNESS.
 
- * **COMPASSION.** 
+ * COMPASSION. 
 
 
 
