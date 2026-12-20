@@ -29,6 +29,10 @@ Ask enough WHYs and one realises how little one knows.
 
 Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
 
+ * Limited sense pleasures.
+ * Mindfulness. 
+ * Compassion.
+
 
 
 
