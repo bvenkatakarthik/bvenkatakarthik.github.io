@@ -31,11 +31,11 @@ Ask enough WHYs and one realises how little one knows.
 
 Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
 
- * LIMITED SENSE PLEASURES.
+ * **LIMITED SENSE PLEASURES.**
    
- * MINDFULNESS.
+ * **MINDFULNESS.**
 
- * COMPASSION. 
+ * **COMPASSION.** 
 
 
 
