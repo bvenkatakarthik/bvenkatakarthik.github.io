@@ -27,7 +27,7 @@ Ask enough WHYs and one realises how little one knows.
 
 # NOTE TO SELF: 
 
-Consider the eightfold path: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
+Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
 
 
 
