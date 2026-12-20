@@ -25,13 +25,17 @@ Greek Maxims:
 
 Ask enough WHYs and one realises how little one knows.
 
+* WHY. 
+
 # NOTE TO SELF: 
 
 Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
 
- * Limited sense pleasures.
- * Mindfulness. 
- * Compassion.
+ * LIMITED SENSE PLEASURES.
+   
+ * MINDFULNESS.
+
+ * COMPASSION. 
 
 
 
