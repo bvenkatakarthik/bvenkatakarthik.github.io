@@ -11,9 +11,9 @@ Link to the Alberta Machine Learning Course: [Link](https://www.coursera.org/spe
 **ROUGH NOTES (!)**    
 Updated: 17/12/2026
 
-# Course 1. Introduction to Applied Machine Learning 
+<h1 style="color: blue;"> Course 1. Introduction to Applied Machine Learning </h1> 
 
-# Introduction  
+<h1 style="color: blue;"> Introduction </h1>  
 
 We will consider Applied Machine Learning. 
 
@@ -101,7 +101,7 @@ Then we will look at the big picture of the machine learning project lifecycle.
 
 We will consider developing a good definition of a problem, and evaluating whether our project is meeting technical and business objectives. 
 
-# What is AI and ML? 
+<h1 style="color: blue;"> What is AI and ML? </h1> 
 
 We're going to define artificial intelligence and machine learning, and provide examples so we can tell them apart. 
 
