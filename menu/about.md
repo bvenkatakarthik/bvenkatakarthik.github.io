@@ -31,9 +31,6 @@ Consider:
 
  * COMPASSION.
 
-# NOTE TO SELF: 
-
-Ask WHYs. 
 
 
 
