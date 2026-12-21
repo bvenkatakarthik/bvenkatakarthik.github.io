@@ -9,7 +9,7 @@ tags: [documentation,sample]
 Link to the Alberta Machine Learning Course: [Link](https://www.coursera.org/specializations/machine-learning-algorithms-real-world). 
 
 **ROUGH NOTES (!)**    
-Updated: 17/12/2026
+Updated: 22/12/2026
 
 <h1 style="color: green;"> Course 1. Introduction to Applied Machine Learning </h1> 
 
@@ -234,6 +234,77 @@ We can't guarantee perfection of course.
 AI is the general discipline where we program the computer to adjust it's behaviour rather than explicitly programming the behaviour itself. 
 
 ML algorithms are AI algorithms where the process of discovery is based on data.
+
+<h1 style="color: green;"> What about Data Science? </h1> 
+
+We will define Data Science, and compare it to Machine Learning. 
+
+We will provide examples, to understand the differences and the overlap between machine learning and data science.
+
+They both rely on data and statistics. They're separate but overlapping disciplines. 
+
+<div align="center">
+    <img src="https://d.l3n.co/6ZN0QZY9.png"/> 
+</div>
+
+Data science is the intersection between statistics, programming, and domain knowledge. 
+
+<div align="center">
+    <img src="https://c.l3n.co/ijfw6zJo.png"/> 
+</div>
+
+**DATA SCIENCE.**
+
+**Data science is about extracting insights from data.** 
+
+Machine learning is about generalizing from data. 
+
+In machine learning, we want to build systems that guess well on examples they haven't seen. In other words, we want the computer to build it's own question-answering machine, rather than having to answer the questions for every possible example ourselves. 
+
+**Example: Playing Poker** 
+
+Consider two approaches to solving the game of two player limit Texas hold 'em. 
+
+**Data Science approach: Poker playing bot** 
+
+Consider a Data Science approach to building a poker playing bot. 
+
+We can look at archives of human expert games. We can use statistical tools to determine what those humans have done. 
+
+We may uncover interesting and previously unknown techniques by doing data analysis. We can use our insights to define the behaviour of our poker bot. 
+
+Ideally, our bot will then imitate excellent human play but it is unlikely to do a lot better. Also it may not have any way of dealing with completely novel situations. 
+
+**Machine Learning approach: Poker playing bot** 
+
+Consider a Machine Learning approach to building a poker playing bot. 
+
+We build a bot that plays the game, maybe even poorly. 
+
+It may analyze human records and pull patterns from there, or it may just play billions of games against itself. It is not restricted to copying what was done before. 
+
+Machine learning techniques led to the development of Cephenus the best Texas hold 'em bot, and DeepStack the first no limit bot to achieve superhuman play. 
+
+**Tldr** 
+
+Machine learning uses data, but isn't limited to copying data. 
+
+Machine learning systems always create a question answering machine. 
+
+A data scientist may use the insights they have found to create a question answering machine. Machine learning systems always create a question answering machine. 
+
+A machine learning system may provide explanations of the insights they use. Data science is about providing those insights to humans. 
+
+Data science is focused on using human expertise to better understand the data you have. Machine learning is focused on building question answering machines, to make predictions on unseen data. 
+
+Hence Machine Learning and Data Science are complimentary fields. 
+
+
+
+
+
+
+
 
 
 
