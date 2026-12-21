@@ -273,7 +273,7 @@ We can look at archives of human expert games. We can use statistical tools to d
 
 We may uncover interesting and previously unknown techniques by doing data analysis. We can use our insights to define the behaviour of our poker bot. 
 
-Ideally, our bot will then imitate excellent human play but it is unlikely to do a lot better. Also it may not have any way of dealing with completely novel situations. 
+Ideally, our bot will then imitate excellent human play. But it is unlikely to do a lot better. Also it may not have any way of dealing with completely novel situations. 
 
 **Machine Learning approach: Poker playing bot** 
 
