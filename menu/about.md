@@ -10,10 +10,6 @@ I intend to use the blog as a digital notebook of sorts, and the posts will most
 
 Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
-If you’re interested in Math, consider Oxford Math Notes: [Link](https://courses.maths.ox.ac.uk/course/index.php?categoryid=25). 
-
-If you’re interested in Math, consider the impact of AI on Math: [Link](https://en.wikipedia.org/wiki/Mathematics_and_artificial_intelligence#Present).
-
 
 # NOTE TO SELF:
 
