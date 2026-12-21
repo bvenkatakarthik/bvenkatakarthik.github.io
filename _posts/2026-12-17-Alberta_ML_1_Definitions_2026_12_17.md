@@ -22,19 +22,20 @@ There will be some theory, but the emphasis will be on how we use machine learni
 There will be just enough theory to understand what's going on and why we're doing certain things. 
 
 We will consider examples. We will see what works, the common mistakes, etc. 
-### Course 1. General Intro.
+
+### [Course 1. General Intro.]
 
 Course 1 is a general introduction to machine learning. We will go over the big concepts for a successful machine learning project. 
 
 We will look at key terms, and how to come up with good machine learning problems. 
 
-### Course 2. Supervised Learning.
+### [Course 2. Supervised Learning.]
 
 In Course 2, we will use a particular kind of machine learning, namely supervised learning. We will use supervised learning to explain the technical details of building and using a model. 
 
 We will discuss several algorithms used for classificiation, and test them out. We will do some math and programming in python. We will learn how to evaluate our system so that we can be confident that it will do what we want it to do. 
 
-### Course 3. Data. 
+### [Course 3. Data.] 
 
 In Course 3, we will talk about Data. 
 
@@ -44,7 +45,7 @@ We will consider how cleaning data, and feature engineering.
 
 We will consider how they have huge impact on an ML model's success. 
 
-### Course 4. Performance. 
+### [Course 4. Performance.] 
 
 In Course 4, we will look at ways to get a better performance from machine learning systems. 
 
@@ -52,7 +53,7 @@ We will think about design choices that make a model perform faster or more accu
 
 We will think about how our machine learning system impacts our business, and how to set up a machine learning project to succeed. 
 
-### Goal 
+### [Goal] 
 
 We will be able to: 
 
@@ -74,7 +75,7 @@ We will focus on the practical, applied aspects of doing machine learning.
 
 We will consider lots of examples to ground our understanding. 
 
-### Overview of Course 1. 
+### [Overview of Course 1.] 
 
 **Three types of machine learning.** 
 
@@ -108,13 +109,13 @@ Sometimes artificial intelligence and machine learning are used interchangeably 
 
 Artificial Intelligence (AI) is the discipline with the broadest definition. 
 
-### Artificial Intelligence
+### [Artificial Intelligence]
 
 **ARTIFICIAL INTELLIGENCE.** 
 
 **Artificial Intelligence is about finding solutions to specific tasks without the solution being explicitly programmed.**
 
-**Example 1:**
+**Example 1: Search**
 
  Computers only do what you tell them to. You have to program each step exactly. 
 
@@ -146,7 +147,7 @@ In fact, when we're trying to find what actions to take to get to a predetermine
 
 **Search is a subfield of AI concerned with finding the optimal path from start to goal given fully specified transitions.**
 
-**Example 2:** 
+**Example 2: Expert Systems** 
 
 Expert systems are another example of classic AI. Expert systems are programmed to use ​logical reasoning to answer questions.
 
@@ -174,7 +175,7 @@ Here are a few reasons expert systems aren't as common:
 
 * When we try to encode what humans say they ​do into purely logical terms, ​we create brittle systems that ​don't end up behaving as we expect. 
 
-### Is this Intelligence? 
+### [Is this Intelligence?] 
 
 The old joke is that people think a task requires intelligence only until a computer can do it, then it must be easy. 
 
@@ -182,7 +183,7 @@ We will avoid getting hung up on what intelligence really means.
 
 Instead, we talk about finding solutions to specific tasks without the solution being explicitly programmed.
 
-### Machine Learning
+### [Machine Learning]
 
 **MACHINE LEARNING.** 
 
@@ -198,13 +199,13 @@ Machine learning uses data, whether stored in a file or collected by interacting
 
 Machine learning is about algorithms that find patterns and use those patterns to guess well on examples we haven't seen yet. 
 
-**Example 1:** 
+**Example 1: Sorting into Categories** 
 
 One simple kind of machine learning is classification, where the system sorts examples into categories. 
 
 For eg, quality control on a factory line, sorting chocolates by kind, labeling images of cats, etc. 
 
-**Example 2:** 
+**Example 2: Predicting Numbers** 
 
 Another kind of machine learning involves predicting numbers. 
 
@@ -212,7 +213,7 @@ Predictions might be about the future like estimating travel time in a map appli
 
 Predictions might also be about something hard to measure directly, like the charge left in a battery, the potential results of an invasive medical test, etc. 
 
-**Example 3:** 
+**Example 3: Sequential Decision Making** 
 
 Another kind of machine learning is sequential decision making. 
 
