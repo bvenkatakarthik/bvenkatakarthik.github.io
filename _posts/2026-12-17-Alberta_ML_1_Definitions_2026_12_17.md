@@ -295,7 +295,9 @@ A data scientist may use the insights they have found to create a question answe
 
 A machine learning system may provide explanations of the insights they use. Data science is about providing those insights to humans. 
 
-Data science is focused on using human expertise to better understand the data you have. Machine learning is focused on building question answering machines, to make predictions on unseen data. 
+Data science is focused on using human expertise to better understand the data you have. 
+
+Machine learning is focused on building question answering machines, to make predictions on unseen data. 
 
 Hence Machine Learning and Data Science are complimentary fields. 
 
