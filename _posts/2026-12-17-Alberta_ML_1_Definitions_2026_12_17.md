@@ -187,7 +187,9 @@ Instead, we talk about finding solutions to specific tasks without the solution 
 
 **MACHINE LEARNING.** 
 
-**Machine Learning is about generalizing from data.** 
+**Machine Learning is about generalizing from data.**
+
+**(Personal: Machine Learning is about generalizing from data, making predictions on unseen data.)** 
 
 <div align="center">
     <img src="https://b.l3n.co/CFhNVKD3.png"/> 
