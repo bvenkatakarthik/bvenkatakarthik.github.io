@@ -65,7 +65,7 @@ We will be able to:
 
 * Practice anticipating and mitigating common pitfalls in applied ML. 
 
-# Introduction to Course 1. 
+<h1 style="color: blue;"> Introduction to Course 1. </h1>
 
 We will look at the big concepts of machine learning. 
 
