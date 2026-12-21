@@ -101,7 +101,7 @@ Then we will look at the big picture of the machine learning project lifecycle.
 
 We will consider developing a good definition of a problem, and evaluating whether our project is meeting technical and business objectives. 
 
-<h1 style="color: goldenrod;"> What is AI and ML? </h1> 
+<h1 style="color: blue;"> What is AI and ML? </h1> 
 
 We're going to define artificial intelligence and machine learning, and provide examples so we can tell them apart. 
 
