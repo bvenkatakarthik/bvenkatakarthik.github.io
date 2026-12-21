@@ -23,19 +23,19 @@ There will be just enough theory to understand what's going on and why we're doi
 
 We will consider examples. We will see what works, the common mistakes, etc. 
 
-### [Course 1. General Intro.]
+### [Course 1. General Intro]
 
 Course 1 is a general introduction to machine learning. We will go over the big concepts for a successful machine learning project. 
 
 We will look at key terms, and how to come up with good machine learning problems. 
 
-### [Course 2. Supervised Learning.]
+### [Course 2. Supervised Learning]
 
 In Course 2, we will use a particular kind of machine learning, namely supervised learning. We will use supervised learning to explain the technical details of building and using a model. 
 
 We will discuss several algorithms used for classificiation, and test them out. We will do some math and programming in python. We will learn how to evaluate our system so that we can be confident that it will do what we want it to do. 
 
-### [Course 3. Data.] 
+### [Course 3. Data] 
 
 In Course 3, we will talk about Data. 
 
@@ -45,7 +45,7 @@ We will consider how cleaning data, and feature engineering.
 
 We will consider how they have huge impact on an ML model's success. 
 
-### [Course 4. Performance.] 
+### [Course 4. Performance] 
 
 In Course 4, we will look at ways to get a better performance from machine learning systems. 
 
@@ -75,7 +75,7 @@ We will focus on the practical, applied aspects of doing machine learning.
 
 We will consider lots of examples to ground our understanding. 
 
-### [Overview of Course 1.] 
+### [Overview of Course 1] 
 
 **Three types of machine learning.** 
 
