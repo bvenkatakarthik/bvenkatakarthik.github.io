@@ -35,8 +35,6 @@ Consider:
 
  * COMPASSION. 
 
-Consider MINDFULNESS and COMPASSION: [Link](https://youtu.be/jJDTRAJPVa4?si=LveKKo5_V3FlWgwj).
-
 
 
 
