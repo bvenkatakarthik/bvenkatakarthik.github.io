@@ -29,7 +29,11 @@ Consider:
    
  * MINDFULNESS.
 
- * COMPASSION. 
+ * COMPASSION.
+
+# NOTE TO SELF: 
+
+Ask WHYs. 
 
 
 
