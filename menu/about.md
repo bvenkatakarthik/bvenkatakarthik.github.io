@@ -29,7 +29,8 @@ Consider:
    
  * MINDFULNESS.
 
- * COMPASSION. 
+ * COMPASSION.
+
 
 
 
