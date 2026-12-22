@@ -301,6 +301,132 @@ Machine learning is focused on building question answering machines, to make pre
 
 Hence Machine Learning and Data Science are complimentary fields. 
 
+<h1 style="color: green;"> The Machine Learning Process </h1> 
+
+We will go through a high level overview of the machine learning process. 
+
+We saw how building a Question-Answering Machine (QuAM) is a critical part of machine learning. 
+
+We will consider the process of building and using Question-Answering Machines (QuAMs). 
+
+1. First, we need to know what question we want answered. 
+
+Eg: Are we trying to automate some decision like what ad to display? 
+
+Figure out how long we have before a pump will fail in our refinery? 
+
+Generate captions for an image? 
+
+Determine whether a patient has a toothache or a sinus infection? ${ \blacksquare }$ 
+
+Whatever question we want answered, the process of using QuAM is the same.
+
+Feed in the relevant information, which we'll call operational data, and out pops an answer, which we hope is correct. 
+
+<div align="center">
+    <img src="https://d.l3n.co/Yl3fxIZ0.png"/> 
+</div>
+
+2. What is this relevant information or operational data? 
+
+Operational data is simple to understand. (We will later talk about learning data). 
+
+We call it operational data to emphasize that it has to be the information you have access to while the QuAM is being used. 
+
+Eg: Consider a facial recognition machine. Feed in an image, and out pops a name. But we can expand it too. We don't have to supply only the image. Maybe we want to provide an image along with metadata describing where and when the picture was taken. Or maybe we won't supply the image at all, but run it through computer vision software first and just feed our machine a list of where all the edges are. There are endless possibilities, ​and deciding what is best requires ​domain knowledge as well as machine learning know-how.
+
+How do we know the QuAM is answering questions correctly? 
+
+That's the key question for applied machine learning. We can never know for sure. 
+
+We can not prove our QuAM is ​answering new questions correctly, ​like how a human cannot say with ​a 100 percent certainty that they have all the answers.
+
+Some learning algorithms let ​the QuAM report a confidence score ​as well as an answer, but not all.
+
+3. Testing. 
+
+The QuAM is always doing the best it can according ​to the question we're asking and ​the data we've given it. ​But best may not be good enough. ​
+
+Hence a critical piece of ​any machine learning process is testing.
+
+Testing while we're building the QuAM. 
+
+Testing while were using the QuAM and monitoring how using it is changing our business. 
+
+We will spend more time about how to test our QuAM. 
+
+4. How do we build a QuAM? 
+
+Building the QuAM is where machine learning algorithms come into play. 
+
+The output of a machine learning algorithm is a QuAM. The technical term for a QuAM is a model. 
+
+<div align="center">
+    <img src="https://a.l3n.co/NxLbEhYg.png"/> 
+</div>
+
+Personal: How QuAMs are built. 
+
+$${ \textbf{Learning Data} \longrightarrow \boxed{\textbf{Learning Algorithm}} \longrightarrow \textbf{QuAM (model)}  .  }$$ 
+
+There are hundreds of families of machine learning algorithms and millions of possibilities. 
+
+Different kinds of learning algorithms create models with different characteristics. 
+
+Some QuAMs provide certainity measures with their answers. Some QuAMs provide details about why a question was answered a particular way. 
+
+We'll experiment with some specific learning algorithms later. 
+
+In a way, the algorithm we pick is not as critical as the other decisions we make when setting up our machine learning process. 
+
+One of the most critical decisions is about our learning data. 
+
+5. Learning data. 
+
+<div align="center">
+    <img src="https://c.l3n.co/LFKCtTbR.png"/> 
+</div>
+
+We want our learning data to be similar to our operational data, or else the answers our QuAM generates may be wrong. 
+
+But we need more than just a copy of the operational data. 
+
+For many kinds of machine learning, our learning data has to include labels. 
+
+When we're trying to build a prediction ​or classification QuAM, ​we have to give the learning algorithm examples ​with correct answers. ​This is the only way the QuAM will be ​able to predict or classify correctly. ​
+
+<div align="center">
+    <img src="https://a.l3n.co/ZOkEaRvr.png"/> 
+</div>
+
+Now we have looked at all the pieces of the machine learning process. 
+
+# Tldr 
+
+Think carefully about the question you want answered and how the QuAM will be used. 
+
+Assemble your learning data, feed it into the learning algorithm, and test the heck out of the QuAM that results. 
+
+The QuAM or model has to be built from learning data by a learning algorithm, and then it can be used in operation. 
+
+<div align="center">
+    <img src="https://d.l3n.co/7igfLbRT.png"/> 
+</div>
+
+<h1 style="color: green;"> Fooling Neural Networks </h1> 
+
+Andrej Karpathy's blog post provides an overview of ways in which image classification QuAMs can be fooled, with illustrations.
+
+Link to blog post: [http://karpathy.github.io/2015/03/30/breaking-convnets/](http://karpathy.github.io/2015/03/30/breaking-convnets/). 
+
+The following paper explores how question-answering machines, in this case a Deep Neural Network classifier, can appear to have high accuracy, but can still be fooled by generated images. 
+
+This is important not just because it illustrates how easy it is to construct pictures that mislead a QuAM, but also shows how machine classification differs from human classification.
+
+Nguyen A, Yosinski J, Clune J. **Deep Neural Networks are Easily Fooled: High Confidence Predictions for Unrecognizable Images**. In _Computer Vision and Pattern Recognition_ (CVPR ’15), IEEE, 2015.
+
+
+
 
 
 
