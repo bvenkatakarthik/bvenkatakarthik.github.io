@@ -21,18 +21,12 @@ Greek Maxims:
 
 # NOTE TO SELF: 
 
-Consider the EIGHTFOLD PATH: [Link](https://en.wikipedia.org/wiki/Buddhism#Noble_Eightfold_Path). 
+Consider also the MIDDLE WAY: [Link](https://en.wikipedia.org/wiki/Middle_Way). 
 
 Consider: 
 
- * LIMITED SENSE PLEASURES.
-   
- * MINDFULNESS.
-
+ * LIMITED SENSE PLEASURES. 
+ * MINDFULNESS. 
  * COMPASSION.
-
-
-
-
 
 
