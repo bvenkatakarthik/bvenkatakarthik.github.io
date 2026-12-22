@@ -10,23 +10,10 @@ I intend to use the blog as a digital notebook of sorts, and the posts will most
 
 Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
-
-# NOTE TO SELF:
-
-Greek Maxims: 
-
-* KNOW YOURSELF.
-
-* NOTHING IN EXCESS. 
-
 # NOTE TO SELF: 
 
-Consider also the MIDDLE WAY: [Link](https://en.wikipedia.org/wiki/Middle_Way). 
+[MINDFULNESS](https://www.uclahealth.org/programs/uclamindful/free-guided-meditations/getting-started): Paying attention to present moment experiences with openness, curiosity, and a willingness to be with what is. 
 
-Consider: 
-
- * LIMITED SENSE PLEASURES. 
- * MINDFULNESS. 
- * COMPASSION.
-
-
+“If anything, however, is ravaged and mutilated, stripped of its original force, it is in those unaware of the
+force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
+cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
