@@ -14,3 +14,6 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 [MINDFULNESS](https://www.uclahealth.org/programs/uclamindful/free-guided-meditations/getting-started): Paying attention to present moment experiences with openness, curiosity, and a willingness to be with what is. 
 
+“If anything, however, is ravaged and mutilated, stripped of its original force, it is in those unaware of the
+force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
+cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
