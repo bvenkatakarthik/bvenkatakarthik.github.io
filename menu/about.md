@@ -19,14 +19,3 @@ Greek Maxims:
 
 * NOTHING IN EXCESS. 
 
-# NOTE TO SELF: 
-
-Consider also the MIDDLE WAY: [Link](https://en.wikipedia.org/wiki/Middle_Way). 
-
-Consider: 
-
- * LIMITED SENSE PLEASURES. 
- * MINDFULNESS. 
- * COMPASSION.
-
-
