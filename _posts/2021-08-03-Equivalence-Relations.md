@@ -18,4 +18,6 @@ Reflexive symmetric transitive relations are traditionally called "Equivalence r
 
 **EDIT** (23/12/2026): 
 
-In essence, an equivalence relation is a weaker form of equality. In an equivalence relation one can still "switch sides" (${ a \sim b \iff b \sim a }$), "take chains of equalities" (${ a \sim b }$ and ${ b \sim c }$ implies ${ a \sim c }$), etc.    
+In essence, an equivalence relation is a weaker form of equality. 
+
+In an equivalence relation, one can still "switch sides" (${ a \sim b \iff b \sim a }$), "take chains of equalities" (${ a \sim b }$ and ${ b \sim c }$ ${ \implies }$ ${ a \sim c }$).     
