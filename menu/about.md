@@ -16,4 +16,4 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 Despite hypocrisies: 
 
-May all beings everywhere be happy and free. 
+May all beings everywhere be happy. 
