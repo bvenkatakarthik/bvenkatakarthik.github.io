@@ -13,3 +13,5 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 “If anything, however, is ravaged and mutilated, stripped of its original force, it is in those unaware of the
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
 cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
+
+Consider KARMA as well. 
