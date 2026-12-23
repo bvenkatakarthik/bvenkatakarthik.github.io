@@ -10,7 +10,7 @@ I intend to use the blog as a digital notebook of sorts, and the posts will most
 
 Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
-I am curious about the Nature of The World. 
+I am curious about The World. 
 
 “If anything, however, is ravaged and mutilated, stripped of its original force, it is in those unaware of the
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
