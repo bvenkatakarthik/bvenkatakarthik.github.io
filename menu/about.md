@@ -17,3 +17,5 @@ cutting themselves off from the creative virtue of what is available to them.”
 Consider **KARMA** as well.
 
 Consider **COMPASSION** as well. Link to a talk: [Link](https://youtu.be/unX4FQqM6vI?si=pScuAnI6synEBLiK). 
+
+Despite hypocrisies: May all life be happy. 
