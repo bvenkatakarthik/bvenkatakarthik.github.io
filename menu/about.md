@@ -14,6 +14,6 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
 cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
 
-Consider **KARMA** and **IMPERMANENCE** as well.
+Consider **KARMA** as well.
 
 Consider **COMPASSION** as well. Link to a talk: [Link](https://youtu.be/unX4FQqM6vI?si=pScuAnI6synEBLiK). 
