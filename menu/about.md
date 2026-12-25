@@ -16,4 +16,8 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **KARMA**, the effects of one’s actions. 
 
-Consider **COMPASSION**, wanting other beings to be free of suffering. 
+Consider **COMPASSION**, wanting other beings to be free of suffering.
+
+# Speculation 
+
+Arguably, there is an aspect of oneself that is with one in all stages of life experience. A form of **PURE AWARENESS**. That is one's **TRUE SELF**.  
