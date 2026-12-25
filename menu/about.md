@@ -14,10 +14,10 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
 cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
 
-Consider potentially **KARMA**, the effects of one’s actions. 
+Consider **KARMA**, the effects of one’s actions. 
 
-Consider potentially **GOD**, an all knowing entity. 
+Consider **GOD**, an all knowing entity. 
 
-Consider potentially **COMPASSION**, wanting others to be free of suffering. 
+Consider **COMPASSION**, wanting others to be free of suffering. 
 
 “May all living beings be free from suffering.” 
