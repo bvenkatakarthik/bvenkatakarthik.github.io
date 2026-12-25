@@ -16,6 +16,6 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **KARMA**, the effects of one’s actions. 
 
-Consider **GOD**, an ALL KNOWING ENTITY. 
+Consider **GOD**, an all knowing entity. 
 
 Consider **COMPASSION**, wanting other beings to be free of suffering. 
