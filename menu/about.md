@@ -18,6 +18,4 @@ Consider **KARMA**, the effects of one’s actions.
 
 Consider **GOD**, an all knowing entity. 
 
-Consider **COMPASSION**, wanting others to be free of suffering. 
-
-“May all living beings be free from suffering.” 
+Consider **COMPASSION**, wanting other beings to be free of suffering. 
