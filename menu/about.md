@@ -19,3 +19,5 @@ Consider **KARMA**, the effects of one’s actions.
 Consider **GOD**, an all knowing entity. 
 
 Consider **COMPASSION**, wanting other beings to be free of suffering. 
+
+Everything is FUNDAMENTALLY AN APPEARANCE IN NATURE.
