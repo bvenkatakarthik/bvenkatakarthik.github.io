@@ -20,4 +20,4 @@ Consider **GOD**, an all knowing entity.
 
 Consider **COMPASSION**, wanting other beings to be free of suffering. 
 
-Everything is **FUNDAMENTALLY AN APPEARANCE IN NATURE.** The other labels, like "good" and "evil", are important but secondary. 
+Everything is **FUNDAMENTALLY AN APPEARANCE IN NATURE.** 
