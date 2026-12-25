@@ -17,3 +17,5 @@ cutting themselves off from the creative virtue of what is available to them.”
 Consider **KARMA** as well.
 
 Consider **COMPASSION** as well. 
+
+“May all living beings be free from suffering.” 
