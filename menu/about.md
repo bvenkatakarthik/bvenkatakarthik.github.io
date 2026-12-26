@@ -20,4 +20,4 @@ Consider **COMPASSION**, wanting other beings to be free of suffering.
 
 # Speculation 
 
-Arguably, there is an aspect of oneself that is with one throughout life experience. A form of **PURE AWARENESS**. That is one's **TRUE SELF**, one can **IDENTIFY WITH**. 
+Arguably, there is an aspect of oneself that is with one throughout life experience. A form of **PURE AWARENESS**. That is one's **TRUE SELF**.
