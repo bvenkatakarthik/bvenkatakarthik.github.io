@@ -18,9 +18,6 @@ Consider **KARMA**, the effects of one’s actions.
 
 Consider **COMPASSION**, wanting other beings to be free of suffering.
 
-| ![](https://c.l3n.co/4CBU1C1L.jpg) | 
-|:—-:|
-| ${ \Large \textbf{MATERIAL POTENCY} }$ | 
 
 | ![](https://b.l3n.co/aYGPmEWE.gif) | 
 |:--:| 
