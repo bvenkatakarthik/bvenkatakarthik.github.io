@@ -20,4 +20,4 @@ Consider **COMPASSION**, wanting other beings to be free of suffering.
 
 | ![](https://b.l3n.co/aYGPmEWE.gif) | 
 |:--:| 
-| ${ \Large \textbf{Life Potency} }$  |
+| ${ \Large \textbf{LIFE POTENCY} }$  |
