@@ -17,7 +17,3 @@ cutting themselves off from the creative virtue of what is available to them.”
 Consider **KARMA**, the effects of one’s actions. 
 
 Consider **COMPASSION**, wanting other beings to be free of suffering.
-
-# Speculation 
-
-Arguably, there is an aspect of oneself that is with one throughout life experience. Arguably, there are aspects to oneself beyond the material world. 
