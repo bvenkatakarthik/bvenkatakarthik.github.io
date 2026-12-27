@@ -22,3 +22,5 @@ Consider **COMPASSION**, wanting other beings to be free of suffering.
 | ![](https://b.l3n.co/aYGPmEWE.gif) | 
 |:--:| 
 | ${  \Large \textbf{LIFE POTENCY} }$  |
+
+“May all living beings be free from suffering.” 
