@@ -23,4 +23,6 @@ Consider **COMPASSION**, wanting other beings to be free of suffering.
 |:--:| 
 | ${  \Large \textbf{LIFE POTENCY} }$  |
 
-“May all living beings be free from suffering.” 
+“May all living beings be free from suffering.”
+
+Consider **MINDFULNESS**, noticing new things. 
