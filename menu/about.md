@@ -19,7 +19,4 @@ Consider **COMPASSION**, wanting other beings to be free of suffering.
 Consider **MINDFULNESS**, noticing new things. 
 
 
-| ![](https://b.l3n.co/aYGPmEWE.gif) | 
-|:--:| 
-| ${  \Large \textbf{LIFE POTENCY} }$  |
 
