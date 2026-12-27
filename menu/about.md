@@ -18,11 +18,10 @@ Consider **KARMA**, the effects of one’s actions.
 
 Consider **COMPASSION**, wanting other beings to be free of suffering.
 
+Consider **MINDFULNESS**, noticing new things. 
+
 
 | ![](https://b.l3n.co/aYGPmEWE.gif) | 
 |:--:| 
 | ${  \Large \textbf{LIFE POTENCY} }$  |
 
-“May all living beings be free from suffering.”
-
-Consider **MINDFULNESS**, noticing new things. 
