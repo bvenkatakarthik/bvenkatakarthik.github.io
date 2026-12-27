@@ -16,7 +16,7 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION**, wanting other beings to be free of suffering.
 
-${ \boxed{\star} }$ Consider **MINDFULNESS**, noticing new things. 
+Consider **MINDFULNESS**, noticing new things. 
 
 
 
