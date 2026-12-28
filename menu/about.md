@@ -16,11 +16,9 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.
 
-"May all living beings be free of suffering." 
+Consider **MINDFULNESS MEDITATION**, noticing new things. 
 
-Consider **MINDFULNESS MEDITATION**, noticing new things.
-
-Harvard [Mindfulness practice](https://www.harvard.edu/in-focus/mindfulness-meditation/): Focus on breath; Expand awareness to other sensations and thoughts.  
+"May all living beings be free of suffering."
 
 
 
