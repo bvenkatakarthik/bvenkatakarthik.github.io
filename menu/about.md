@@ -16,9 +16,7 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.
 
-Consider **MINDFULNESS MEDITATION**, noticing new things.
-
-**THE WORLD** is a mystery. 
+Consider **MINDFULNESS MEDITATION**, noticing new things. 
 
 
 
