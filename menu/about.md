@@ -18,7 +18,7 @@ Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering
 
 Consider **MINDFULNESS MEDITATION**, noticing new things.
 
-Note that **LIFE EXPERIENCE** is still a mystery. 
+**THE WORLD** is still a mystery. 
 
 
 
