@@ -20,7 +20,7 @@ Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering
 
 Consider **MINDFULNESS MEDITATION**, noticing new things.
 
-Harvard [Mindfulness practice](https://www.harvard.edu/in-focus/mindfulness-meditation/): Focus on breath; Expand awareness to other sensations and thoughts; Observe your experience.  
+Harvard [Mindfulness practice](https://www.harvard.edu/in-focus/mindfulness-meditation/): Focus on breath; Expand awareness to other sensations and thoughts.  
 
 
 
