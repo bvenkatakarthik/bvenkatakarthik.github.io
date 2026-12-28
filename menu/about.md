@@ -18,8 +18,6 @@ Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering
 
 Consider **MINDFULNESS MEDITATION**, noticing new things. 
 
-"May all living beings be free of suffering."
-
 
 
 
