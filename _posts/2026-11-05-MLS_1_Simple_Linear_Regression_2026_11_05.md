@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "MLS-1 Simple Linear Regression"
+title: "CS MLS-1 Simple Linear Regression"
 author: "Karthik"
 categories: journal
 tags: [documentation,sample]
