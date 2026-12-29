@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "MLS-3 Linear Regression using Gradient Descent"
+title: "CS MLS-3 Linear Regression using Gradient Descent"
 author: "Karthik"
 categories: journal
 tags: [documentation,sample]

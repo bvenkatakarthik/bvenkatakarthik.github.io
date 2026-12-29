@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "MLS-2 Multiple Linear Regression"
+title: "CS MLS-2 Multiple Linear Regression"
 author: "Karthik"
 categories: journal
 tags: [documentation,sample]

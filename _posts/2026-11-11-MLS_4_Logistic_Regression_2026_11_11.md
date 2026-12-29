@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "MLS-4 Logistic Regression"
+title: "CS MLS-4 Logistic Regression"
 author: "Karthik"
 categories: journal
 tags: [documentation,sample]
