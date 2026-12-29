@@ -18,8 +18,6 @@ Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering
 
 Consider the **ILLUSION OF FREE WILL**: [Link](https://youtube.com/shorts/_QaFOmtvtSU?si=oSfTyUSiMiRfZwYx).  
 
-The ultimate cause of things is Nature. 
-
 
 
 
