@@ -18,7 +18,7 @@ Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering
 
 Consider the **ILLUSION OF FREE WILL**: [Link](https://youtube.com/shorts/_QaFOmtvtSU?si=oSfTyUSiMiRfZwYx).  
 
-The Ultimate Cause of Things is Nature. 
+The ultimate cause of things is Nature. 
 
 
 
