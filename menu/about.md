@@ -16,9 +16,7 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering. 
 
-Consider the **ILLUSION OF FREE WILL**: [Link](https://youtube.com/shorts/_QaFOmtvtSU?si=oSfTyUSiMiRfZwYx).  
-
-Nature is the **ULTIMATE CAUSE** of things. 
+Consider the **ILLUSION OF FREE WILL**: [Link](https://youtube.com/shorts/_QaFOmtvtSU?si=oSfTyUSiMiRfZwYx).   
 
 
 
