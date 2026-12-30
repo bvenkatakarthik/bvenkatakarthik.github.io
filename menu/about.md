@@ -16,7 +16,7 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering. 
 
-When seeing any suffering being, one realises no one is immune from suffering.    
+One realises no one is immune from suffering.    
 
 
 
