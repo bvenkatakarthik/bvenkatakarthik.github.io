@@ -12,7 +12,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.    
 
-Consider that much about **[THE WORLD](https://en.wikipedia.org/wiki/Universe)** is unknown. 
+Consider **MINDFULNESS MEDITATION**, noticing new things. 
 
 
 
