@@ -16,6 +16,8 @@ cutting themselves off from the creative virtue of what is available to them.”
 
 Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.
 
+Arguably, **PURE AWARENESS** is constant throughout life experience. Consider emphasising on **PURE AWARENESS** throughout life experience. 
+
 There are things in the World we do not understand.   
 
 
