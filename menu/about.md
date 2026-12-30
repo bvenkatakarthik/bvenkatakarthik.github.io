@@ -14,11 +14,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
 cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
 
-Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.
-
-Consider emphasising on **PURE AWARENESS**. 
-
-(Arguably, **PURE AWARENESS** is constant throughout life experience.)    
+Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.  
 
 
 
