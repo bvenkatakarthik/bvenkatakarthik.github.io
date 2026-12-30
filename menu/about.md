@@ -14,7 +14,9 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 force resting within themselves and who imagine they are despoiling something at their mercy, while they are only
 cutting themselves off from the creative virtue of what is available to them.” - Grothendieck (paraphrased). 
 
-Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering.  
+Consider **COMPASSION MEDITATION**, wanting other beings to be free of suffering. 
+
+When seeing any suffering being, one realises the suffering could have struck oneself as well.   
 
 
 
