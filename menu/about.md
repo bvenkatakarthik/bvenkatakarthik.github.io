@@ -12,7 +12,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 # Note: 
 
-Consider **GOD**, and surrendering to **GOD**. 
+Consider **MINDFULNESS**, emphasising on **PURE AWARENESS**.  
 
 
 
