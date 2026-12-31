@@ -12,7 +12,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 # Note: 
 
-Consider **MINDFULNESS**, emphasising on **PURE AWARENESS**.  
+Consider **MINDFULNESS**, viewing life experience from a distance. 
 
 
 
