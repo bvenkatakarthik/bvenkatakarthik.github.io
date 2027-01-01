@@ -12,5 +12,5 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 # Note: 
 
-Consider trying to understand the **SOUL OF THINGS**. 
+Consider trying to **UNDERSTAND THE SOUL OF THINGS**. 
 
