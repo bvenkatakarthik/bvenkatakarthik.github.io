@@ -12,5 +12,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 # Note: 
 
-Consider trying to **UNDERSTAND THE SOUL OF THINGS**. 
+Consider trying to **UNDERSTAND THE SOUL OF THINGS**.
+
+Much of human progress was because of trying to **UNDERSTAND THE SOUL OF THINGS**.
 
