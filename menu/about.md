@@ -14,7 +14,7 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 Consider trying to **UNDERSTAND THE SOUL OF THINGS**. 
 
-# Speculation:  
+Speculation: 
 
 There is happiness in considering oneself as a **SERVANT OF GOD**. 
 
