@@ -10,6 +10,8 @@ I intend to use the blog as a digital notebook of sorts, and the posts will most
 
 Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com. 
 
+List of online educational platforms: [Link](https://en.wikipedia.org/wiki/List_of_online_educational_resources). 
+
 # Note: 
 
 Consider trying to understand the **SOUL OF THINGS**.
