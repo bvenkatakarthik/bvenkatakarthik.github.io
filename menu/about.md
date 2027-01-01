@@ -16,7 +16,7 @@ Consider trying to **UNDERSTAND THE SOUL OF THINGS**.
 
 # Note: 
 
-Consider the Krishna Consciousness Movement: 
+Speculation:  
 
 There is happiness in considering oneself as a **SERVANT OF GOD**. 
 
