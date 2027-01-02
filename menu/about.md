@@ -16,7 +16,7 @@ I suspect **DESIRE** is a key driver of evolution.
 
 | ![](https://b.l3n.co/aYGPmEWE.gif) | 
 |:--:| 
-| ${ \textbf{DESIRE and EVOLUTION} }$  |
+| ${ \textbf{DESIRE AND EVOLUTION} }$  |
 
 Consider **DESIRE FOR THE GOOD OF ALL**. 
 
