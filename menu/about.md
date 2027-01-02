@@ -16,6 +16,8 @@ An approximate notion of good and evil:
 
 Among all things lost or gained, loss of truth is quite severe.  
 
+$${ \boxed{\textbf{TRUTH. KNOWLEDGE.}} }$$ 
+
 
 
 
