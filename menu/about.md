@@ -12,8 +12,5 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 "There is only one good, knowledge, and one evil, ignorance." - Socrates. 
 
-Among all things lost or gained, loss of truth is quite severe.   
-
-
 
 
