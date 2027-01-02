@@ -10,8 +10,6 @@ I intend to use the blog as a digital notebook of sorts, and the posts will most
 
 Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
-# Truth
-
 An approximate notion of good and evil: 
 
 "There is only one good, knowledge, and one evil, ignorance." - Socrates. 
