@@ -12,7 +12,9 @@ Feel free to email me. My mail id is bvenkatakarthik (at) gmail (dot) com.
 
 An approximate notion of good and evil: 
 
-"There is only one good, knowledge, and one evil, ignorance." - Socrates.  
+"There is only one good, knowledge, and one evil, ignorance." - Socrates. 
+
+Among all things lost or gained, loss of truth is quite severe.  
 
 
 
